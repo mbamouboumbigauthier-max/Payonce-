@@ -1,8 +1,0 @@
-{
-  "expo": {
-    "name": "PayOnce",
-    "slug": "payonce",
-    "version": "1.0.0",
-    "android": { "package": "com.payonce.app" }
-  }
-}
